@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Google Colab
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+
+# Temporary downloads
+downloads/
